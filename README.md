@@ -5,6 +5,7 @@ I build AI tools & apps. Simple tools, real workflows.
 ## Featured
 
 - **[MuseSquad](https://github.com/arghhub666/musesquad)** — manage multiple AI accounts in one app, with separate sessions per slot, Team Room, tasks and a token monitor. Windows and Android.
+- **[Creator Tools MCP](https://github.com/arghhub666/creator-tools-mcp)** — seven creator utilities for AI agents over MCP, on PyPI and in the official MCP Registry.
 - **[Creator Content Pack](https://github.com/arghhub666/creator-content-pack)** — four free creator skills in one pack: repurposing planner, narration timing, safe-zone checker and comment reply helper.
 - **[MuseSquad Quick Start](https://github.com/arghhub666/musesquad-quick-start)** — a free skill that walks through setting up MuseSquad.
 
