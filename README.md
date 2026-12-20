@@ -21,3 +21,20 @@ Practical AI-agent skills with tested scripts, MIT licensed:
 - [Cron Schedule Explainer](https://github.com/arghhub666/cron-schedule-explainer) — cron expressions explained with next run times
 
 More free and premium skills are available on Agensi under the same name.
+
+## Templates and tools on Gumroad
+
+- **AuthDash Pro** — authentication dashboard template
+- **AdminDash Pro** — admin dashboard template
+- **SaaSLaunch** — SaaS starter template
+- **DevTools Kit** — developer tools collection
+- **RestoPro** — restaurant business template
+
+Browse the full catalog: https://arghngrh.gumroad.com
+
+## Affiliate program
+
+Templates and developer tools from this profile are also available on Gumroad, with a public affiliate program paying **30% commission** on every sale you refer.
+
+- Store: https://arghngrh.gumroad.com
+- Join as an affiliate: https://arghngrh.gumroad.com/affiliates
