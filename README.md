@@ -38,3 +38,4 @@ Templates and developer tools from this profile are also available on Gumroad, w
 
 - Store: https://arghngrh.gumroad.com
 - Join as an affiliate: https://arghngrh.gumroad.com/affiliates
+- Blog: https://arghngrh.blogspot.com — guides for small-business websites and templates.
